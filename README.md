@@ -4,7 +4,7 @@
 
 ### 💻 Software Engineering Student | 📱 Flutter Developer | 🚀 Problem Solver
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Real+Applications;Flutter+%26+Mobile+App+Development;Full-Stack+Development+Enthusiast;Passionate+Problem+Solver;Always+Learning+Something+New" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Real+Applications;Flutter+%26+Mobile+App+Development;Passionate+Problem+Solver;Always+Learning+Something+New" alt="Typing SVG" />
 
 <br>
 
@@ -25,7 +25,6 @@ I enjoy building applications from the ground up, exploring new technologies, an
 ```text
 🎓 Software Engineering Student
 📱 Mobile App Development
-🌐 Full-Stack Development
 🧠 Problem Solving
 🏗️ Clean Architecture
 🚀 Always Building & Learning
